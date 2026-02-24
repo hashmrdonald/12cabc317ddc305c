@@ -1,0 +1,299 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Ep_Title,Arial,30,&H00000000,&H000000FF,&H00000000,&H64000000,0,-1,0,0,100,100,0,0,1,0,1,2,0010,0010,0104,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.38,0:00:07.84,Main,Crowd,0000,0000,0000,,What is this?
+Dialogue: 0,0:00:08.48,0:00:09.93,Main,Crowd,0000,0000,0000,,Everyone get outside!
+Dialogue: 0,0:00:12.01,0:00:13.35,Main,Demon Lord,0000,0000,0000,,I've come to visit.
+Dialogue: 0,0:00:15.36,0:00:18.08,Main,Ike,0000,0000,0000,,D-Demon Lord?
+Dialogue: 0,0:00:18.51,0:00:22.04,Main,Demon Lord,0000,0000,0000,,Ike, you need to head back now.
+Dialogue: 0,0:00:23.62,0:00:25.67,Main,Demon Lord,0000,0000,0000,,Cefiro is in danger.
+Dialogue: 0,0:00:37.67,0:00:39.39,Main,Soldier,0000,0000,0000,,Fire!
+Dialogue: 0,0:00:44.31,0:00:49.60,Main,Demon Lord,0000,0000,0000,,Cefiro conquered Alesta, but it was a trap.
+Dialogue: 0,0:00:49.60,0:00:50.19,Main,Ike,0000,0000,0000,,A trap?
+Dialogue: 0,0:00:50.68,0:00:57.34,Main,Demon Lord,0000,0000,0000,,The enemy lured her inside the \Ncastle and then surrounded her.
+Dialogue: 0,0:00:58.64,0:00:59.58,Main,Ike,0000,0000,0000,,How many are there?
+Dialogue: 0,0:01:00.54,0:01:02.00,Main,Demon Lord,0000,0000,0000,,Around 5,000.
+Dialogue: 0,0:01:02.62,0:01:04.07,Main,Demon Lord,0000,0000,0000,,There is very little time.
+Dialogue: 0,0:01:05.01,0:01:08.58,Main,Demon Lord,0000,0000,0000,,I've done what was needed to \Nget your brigade ready to deploy.
+Dialogue: 0,0:01:09.50,0:01:12.46,Main,Demon Lord,0000,0000,0000,,You must be the one to save Cefiro.
+Dialogue: 0,0:02:44.51,0:02:49.02,Ep_Title,Demon Lord,0000,0000,0000,,{\fad(725,0)}Cefiro Is Defeated
+Dialogue: 0,0:02:54.77,0:02:59.17,Main,Man,0000,0000,0000,,General E Rudle, Alesta will fall soon.
+Dialogue: 0,0:02:59.17,0:02:59.85,Main,E Rudle,0000,0000,0000,,All right.
+Dialogue: 0,0:03:00.53,0:03:02.22,Main,E Rudle,0000,0000,0000,,It's time for me to go myself.
+Dialogue: 0,0:03:02.22,0:03:02.66,Main,Rudle's Adjutant,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:03:20.89,0:03:22.47,Main,Fiorentina,0000,0000,0000,,Push them back!
+Dialogue: 0,0:03:52.20,0:03:55.27,Main,Valtel,0000,0000,0000,,Tough, for a demon.
+Dialogue: 0,0:03:55.27,0:03:57.75,Main,Valtel,0000,0000,0000,,But you're finished.
+Dialogue: 0,0:03:59.11,0:04:00.78,Italics,Fiorentina,0000,0000,0000,,Cefiro-sama...
+Dialogue: 0,0:04:15.35,0:04:17.10,Main,Satie,0000,0000,0000,,Huh? Here?
+Dialogue: 0,0:04:17.10,0:04:19.09,Main,Satie,0000,0000,0000,,We're back?
+Dialogue: 0,0:04:19.09,0:04:19.76,Main,Ike,0000,0000,0000,,Yes.
+Dialogue: 0,0:04:20.24,0:04:23.57,Main,Satie,0000,0000,0000,,Teleportation magic sure is convenient.
+Dialogue: 0,0:04:26.26,0:04:27.92,Main,Satie,0000,0000,0000,,Which means...
+Dialogue: 0,0:04:27.92,0:04:32.56,Main,Satie,0000,0000,0000,,Master, can you travel \Nbetween here and Xenobia?
+Dialogue: 0,0:04:32.56,0:04:34.22,Main,Ike,0000,0000,0000,,That's correct.
+Dialogue: 0,0:04:35.50,0:04:38.65,Main,Satie,0000,0000,0000,,And the betrothal was finally postponed, too.
+Dialogue: 0,0:04:38.65,0:04:41.18,Main,Satie,0000,0000,0000,,You're too serious, Master.
+Dialogue: 0,0:04:43.51,0:04:44.43,Main,Ike,0000,0000,0000,,Enter.
+Dialogue: 0,0:04:45.57,0:04:48.80,Main,Jiron,0000,0000,0000,,Good, you're back, Ike-sama!
+Dialogue: 0,0:04:48.80,0:04:49.88,Main,Ike,0000,0000,0000,,What happened?
+Dialogue: 0,0:04:49.88,0:04:51.77,Main,Jiron,0000,0000,0000,,Big trouble!
+Dialogue: 0,0:04:52.22,0:04:55.48,Main,Jiron,0000,0000,0000,,The Alliance of Kings \Nstarted an all-out attack!
+Dialogue: 0,0:05:02.85,0:05:04.32,Main,Ike,0000,0000,0000,,This is...
+Dialogue: 0,0:05:04.96,0:05:06.47,Main,Ike,0000,0000,0000,,They got us here, too?
+Dialogue: 0,0:05:06.47,0:05:07.57,Main,Jiron,0000,0000,0000,,Yes.
+Dialogue: 0,0:05:07.57,0:05:12.52,Main,Jiron,0000,0000,0000,,But, and this is hard to \Nbelieve... a girl saved us!
+Dialogue: 0,0:05:12.52,0:05:13.54,Main,Ike,0000,0000,0000,,A girl?
+Dialogue: 0,0:05:13.80,0:05:16.16,Main,Jiron,0000,0000,0000,,She was incredibly strong, this young girl!
+Dialogue: 0,0:05:16.16,0:05:18.98,Main,Jiron,0000,0000,0000,,She took out all the enemies on her own!
+Dialogue: 0,0:05:21.27,0:05:22.89,Main,Ike,0000,0000,0000,,So that's what happened.
+Dialogue: 0,0:05:23.76,0:05:28.96,Main,Ike,0000,0000,0000,,Jiron, I'm heading to Alesta immediately \Nto support Cefiro-sama's army.
+Dialogue: 0,0:05:28.96,0:05:29.58,Main,Jiron,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:05:30.22,0:05:32.68,Main,Ike,0000,0000,0000,,How many forces do we \Nhave available right now?
+Dialogue: 0,0:05:33.21,0:05:36.25,Main,Jiron,0000,0000,0000,,Around 100 were wounded in the last battle.
+Dialogue: 0,0:05:36.25,0:05:39.44,Main,Jiron,0000,0000,0000,,So we only have around 500 at the moment.
+Dialogue: 0,0:05:40.63,0:05:45.40,Main,Jiron,0000,0000,0000,,And we need to leave a \Nminimum of forces here...
+Dialogue: 0,0:05:45.40,0:05:48.07,Main,Jiron,0000,0000,0000,,So I think we actually have even less.
+Dialogue: 0,0:05:48.33,0:05:49.45,Main,Ike,0000,0000,0000,,I see.
+Dialogue: 0,0:05:49.45,0:05:51.44,Main,Jiron,0000,0000,0000,,Um, how many does the enemy have?
+Dialogue: 0,0:05:51.44,0:05:52.63,Main,Ike,0000,0000,0000,,Five thousand.
+Dialogue: 0,0:05:52.63,0:05:54.79,Main,Jiron,0000,0000,0000,,Do we have a chance?
+Dialogue: 0,0:05:55.16,0:06:00.25,Main,Ike,0000,0000,0000,,Gamos, Beio, Kushana and their respective \Nbrigades are all fighting in other areas.
+Dialogue: 0,0:06:00.84,0:06:02.71,Main,Ike,0000,0000,0000,,We have to do it alone.
+Dialogue: 0,0:06:04.20,0:06:05.48,Main,Gunther,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:06:08.01,0:06:09.15,Main,Ike,0000,0000,0000,,Gunther-sama!
+Dialogue: 0,0:06:10.18,0:06:13.18,Main,Gunther,0000,0000,0000,,I think I'll be able to repay my debt to you.
+Dialogue: 0,0:06:14.92,0:06:20.22,Main,Ike,0000,0000,0000,,The guns you've made have\N already more than repaid us.
+Dialogue: 0,0:06:20.22,0:06:22.85,Main,Ike,0000,0000,0000,,I'm not the one who makes the guns.
+Dialogue: 0,0:06:22.85,0:06:24.90,Main,Ike,0000,0000,0000,,They're made by dwarven craftsmen.
+Dialogue: 0,0:06:25.23,0:06:29.70,Main,Ike,0000,0000,0000,,But there are dwarven warriors in \Nthis city as well as craftsmen.
+Dialogue: 0,0:06:29.70,0:06:31.37,Main,Ike,0000,0000,0000,,Around a hundred.
+Dialogue: 0,0:06:31.92,0:06:35.87,Main,Ike,0000,0000,0000,,They'll serve you well in battle.
+Dialogue: 0,0:06:35.87,0:06:37.41,Main,Ike,0000,0000,0000,,Are you sure?
+Dialogue: 0,0:06:37.41,0:06:40.33,Main,Ike,0000,0000,0000,,This battle has nothing \Nto do with the dwarves.
+Dialogue: 0,0:06:41.15,0:06:45.44,Main,Gunther,0000,0000,0000,,No... if the Demon Lord's army \Nwins and unifies the world,
+Dialogue: 0,0:06:45.44,0:06:48.18,Main,Gunther,0000,0000,0000,,they'll make a country for us dwarves, right?
+Dialogue: 0,0:06:48.18,0:06:51.63,Main,Ike,0000,0000,0000,,That, I can promise by my name.
+Dialogue: 0,0:06:51.63,0:06:54.81,Main,Ike,0000,0000,0000,,But the Demon Lord's army \Nis struggling right now.
+Dialogue: 0,0:06:54.81,0:06:58.27,Main,Ike,0000,0000,0000,,We may not be able to fulfill that promise.
+Dialogue: 0,0:06:58.27,0:07:00.36,Main,Gunther,0000,0000,0000,,If that happens, it happens.
+Dialogue: 0,0:07:00.36,0:07:04.73,Main,Gunther,0000,0000,0000,,It will mean I made an error in \Nmy judgment, and nothing more.
+Dialogue: 0,0:07:06.69,0:07:11.82,Main,Gunther,0000,0000,0000,,You've given a home all the dwarves \Nwho were wandering the land.
+Dialogue: 0,0:07:12.46,0:07:16.16,Main,Gunther,0000,0000,0000,,If nothing else, I need \Nto repay you for that.
+Dialogue: 0,0:07:16.62,0:07:20.62,Main,Gunther,0000,0000,0000,,The dwarves are a race \Nthat never forgets a debt!
+Dialogue: 0,0:07:25.08,0:07:27.42,Main,Ike,0000,0000,0000,,I thank you for your help.
+Dialogue: 0,0:07:28.24,0:07:29.23,Main,Men,0000,0000,0000,,Ike-sama.
+Dialogue: 0,0:07:32.56,0:07:34.61,Main,Men,0000,0000,0000,,Let us help, too.
+Dialogue: 0,0:07:34.61,0:07:36.51,Main,Men,0000,0000,0000,,We'll go with you.
+Dialogue: 0,0:07:36.51,0:07:38.18,Main,Men,0000,0000,0000,,Please!
+Dialogue: 0,0:07:38.18,0:07:40.48,Main,Jiron,0000,0000,0000,,Don't you dare suggest \Nyou could fight, humans!
+Dialogue: 0,0:07:40.48,0:07:44.06,Main,Men,0000,0000,0000,,We don't know how long this war will last!
+Dialogue: 0,0:07:44.52,0:07:47.76,Main,Men,0000,0000,0000,,We have to protect our own lives ourselves!
+Dialogue: 0,0:07:47.76,0:07:49.19,Main,Men,0000,0000,0000,,That's what I think!
+Dialogue: 0,0:07:50.05,0:07:51.27,Main,Ike,0000,0000,0000,,Are you sure?
+Dialogue: 0,0:07:51.27,0:07:53.15,Main,Ike,0000,0000,0000,,We're the Demon Lord's army!
+Dialogue: 0,0:07:53.15,0:07:54.28,Main,Jiron,0000,0000,0000,,Ike-sama?
+Dialogue: 0,0:07:54.56,0:07:58.19,Main,Men,0000,0000,0000,,Our last ruler levied \Nimpossible taxes on us.
+Dialogue: 0,0:07:58.19,0:08:01.00,Main,Men,0000,0000,0000,,We were all at the point of breaking.
+Dialogue: 0,0:08:01.44,0:08:05.20,Main,Men,0000,0000,0000,,But since you took over this town,
+Dialogue: 0,0:08:05.20,0:08:08.21,Main,Men,0000,0000,0000,,we've become many times more\Nprosperous than we were before.
+Dialogue: 0,0:08:08.48,0:08:15.43,Main,Men,0000,0000,0000,,And during the last attack, your soldiers \Nsacrificed themselves to protect us!
+Dialogue: 0,0:08:15.76,0:08:22.72,Main,Men,0000,0000,0000,,Without your help, we would've \Nstarved or become bandits.
+Dialogue: 0,0:08:22.72,0:08:25.28,Main,Men,0000,0000,0000,,Please give us a chance to repay you!
+Dialogue: 0,0:08:25.28,0:08:26.40,Main,Men,0000,0000,0000,,Please!
+Dialogue: 0,0:08:26.88,0:08:30.48,Main,Jiron,0000,0000,0000,,Ike-sama! Demons can't accept human help!
+Dialogue: 0,0:08:31.64,0:08:32.48,Main,Jiron,0000,0000,0000,,Oink!
+Dialogue: 0,0:08:32.48,0:08:33.82,Main,Jiron,0000,0000,0000,,That's so mean, oink!
+Dialogue: 0,0:08:34.11,0:08:36.09,Main,Lilith,0000,0000,0000,,Stop oinking up the place.
+Dialogue: 0,0:08:36.09,0:08:38.91,Main,Lilith,0000,0000,0000,,Since when do you get to \Ntell Ike-sama what to do?
+Dialogue: 0,0:08:38.91,0:08:40.27,Main,Lilith,0000,0000,0000,,You're way too ugly!
+Dialogue: 0,0:08:40.27,0:08:40.86,Main,Jiron,0000,0000,0000,,Oink!
+Dialogue: 0,0:08:40.86,0:08:42.01,Main,Satie,0000,0000,0000,,That's right!
+Dialogue: 0,0:08:42.01,0:08:43.02,Main,Jiron,0000,0000,0000,,Oink!
+Dialogue: 0,0:08:42.01,0:08:45.45,Main,Satie,0000,0000,0000,,I'm sure Master has some plan!
+Dialogue: 0,0:08:45.45,0:08:46.16,Main,Jiron,0000,0000,0000,,Oink!
+Dialogue: 0,0:08:46.16,0:08:50.11,Main,Lilith,0000,0000,0000,,Somebody as ugly as you has no \Nbusiness telling Ike-sama what to do!
+Dialogue: 0,0:08:50.11,0:08:50.94,Main,Jiron,0000,0000,0000,,Oink!
+Dialogue: 0,0:08:50.94,0:08:52.36,Main,Satie,0000,0000,0000,,That's right!
+Dialogue: 0,0:08:52.36,0:08:56.22,Main,Satie,0000,0000,0000,,You don't even know what kind of deep \Nthoughts are going through his head!
+Dialogue: 0,0:08:56.22,0:08:57.58,Main,Satie,0000,0000,0000,,So apologize!
+Dialogue: 0,0:08:57.58,0:08:58.80,Main,Jiron,0000,0000,0000,,I'm sorry!
+Dialogue: 0,0:09:01.58,0:09:04.73,Main,Ike,0000,0000,0000,,I'm happy you all feel that way.
+Dialogue: 0,0:09:04.73,0:09:07.45,Main,Ike,0000,0000,0000,,We'll split our forces in two, then.
+Dialogue: 0,0:09:07.45,0:09:10.16,Main,Ike,0000,0000,0000,,One force will go to Alesta with us.
+Dialogue: 0,0:09:10.16,0:09:13.81,Main,Ike,0000,0000,0000,,The other will stay here to protect Ivalias.
+Dialogue: 0,0:09:15.64,0:09:18.66,Main,Ike,0000,0000,0000,,And I want to ask something \Nfrom those who stay.
+Dialogue: 0,0:09:18.96,0:09:21.12,Main,Men,0000,0000,0000,,Anything you need!
+Dialogue: 0,0:09:21.44,0:09:26.59,Main,Ike,0000,0000,0000,,The Alliance of Kings may attack \Nonce more while we're gone.
+Dialogue: 0,0:09:27.12,0:09:30.34,Main,Ike,0000,0000,0000,,When that happens, surrender, do not fight.
+Dialogue: 0,0:09:33.17,0:09:34.80,Main,Men,0000,0000,0000,,B-But...
+Dialogue: 0,0:09:35.12,0:09:39.01,Main,Ike,0000,0000,0000,,If they think you're working with \Ndemons, they'll punish you harshly.
+Dialogue: 0,0:09:39.01,0:09:40.76,Main,Ike,0000,0000,0000,,They may execute you.
+Dialogue: 0,0:09:41.20,0:09:43.10,Main,Ike,0000,0000,0000,,I do not want that.
+Dialogue: 0,0:09:43.70,0:09:44.73,Main,All,0000,0000,0000,,Ike-sama.
+Dialogue: 0,0:09:45.29,0:09:46.44,Main,Ike,0000,0000,0000,,I say this again.
+Dialogue: 0,0:09:47.03,0:09:49.69,Main,Ike,0000,0000,0000,,Do not resist uselessly.
+Dialogue: 0,0:10:05.99,0:10:09.46,Main,Ike,0000,0000,0000,,It's a four-day march to Alesta over land.
+Dialogue: 0,0:10:11.38,0:10:14.87,Italics,Ike,0000,0000,0000,,Thanks to everyone's help, \Nthe brigade has grown in size.
+Dialogue: 0,0:10:15.84,0:10:19.79,Italics,Ike,0000,0000,0000,,But the enemy still has us \Nbadly outnumbered.
+Dialogue: 0,0:10:21.26,0:10:24.95,Italics,Ike,0000,0000,0000,,I need to think of some kind \Nof tactic on the way there.
+Dialogue: 0,0:10:25.55,0:10:30.33,Italics,Ike,0000,0000,0000,,I hope Cefiro-sama can \Nhold out until we arrive.
+Dialogue: 0,0:10:41.87,0:10:43.94,Main,Cefiro,0000,0000,0000,,Our lines have fallen apart!
+Dialogue: 0,0:10:44.56,0:10:46.07,Main,Cefiro,0000,0000,0000,,Push them back!
+Dialogue: 0,0:10:56.94,0:10:59.21,Italics,Cefiro,0000,0000,0000,,We're vastly outnumbered.
+Dialogue: 0,0:10:59.21,0:11:00.34,Italics,Cefiro,0000,0000,0000,,We're slowly losing.
+Dialogue: 0,0:11:01.85,0:11:06.56,Italics,Cefiro,0000,0000,0000,,If we can't separate the enemies inside \Nfrom those outside, we'll be crushed.
+Dialogue: 0,0:11:07.09,0:11:10.77,Italics,Cefiro,0000,0000,0000,,Can I use Meteo Schlagen?
+Dialogue: 0,0:11:13.86,0:11:17.82,Italics,Cefiro,0000,0000,0000,,If I use magic now, \Nthe orcs will be caught up in it.
+Dialogue: 0,0:11:19.55,0:11:22.11,Italics,Cefiro,0000,0000,0000,,I need to get to where \NI can see the soldiers outside.
+Dialogue: 0,0:11:29.87,0:11:33.62,Main,Valtel,0000,0000,0000,,You're not the only one \Nwho can use Explodiren.
+Dialogue: 0,0:11:33.62,0:11:34.63,Main,Valtel,0000,0000,0000,,Surround her.
+Dialogue: 0,0:11:34.63,0:11:35.98,Main,Cefiro,0000,0000,0000,,Weaklings!
+Dialogue: 0,0:11:45.82,0:11:47.35,Main,Valtel,0000,0000,0000,,You won't escape!
+Dialogue: 0,0:11:55.26,0:11:56.19,Main,Valtel,0000,0000,0000,,Damn it!
+Dialogue: 0,0:12:10.99,0:12:14.46,Main,Cefiro,0000,0000,0000,,Hang in there, \Njust a little while longer.
+Dialogue: 0,0:12:18.08,0:12:20.62,Main,Cefiro,0000,0000,0000,,Darker than the blackest star...
+Dialogue: 0,0:12:20.62,0:12:22.38,Main,Cefiro,0000,0000,0000,,Within the depths of true darkness...
+Dialogue: 0,0:12:22.88,0:12:25.89,Main,Cefiro,0000,0000,0000,,When the star of the heavenly wolf \Nshines, stained with crimson...
+Dialogue: 0,0:12:26.91,0:12:30.62,Main,Cefiro,0000,0000,0000,,A calamitous white light that brings \Nthis world to the next one...
+Dialogue: 0,0:12:31.84,0:12:34.41,Main,Cefiro,0000,0000,0000,,Answer my holy demand.
+Dialogue: 0,0:12:34.41,0:12:35.62,Main,Cefiro,0000,0000,0000,,Meteo...
+Dialogue: 0,0:13:29.62,0:13:32.95,Main,Men,0000,0000,0000,,Hey, how much do you \Nthink orc teeth sell for?
+Dialogue: 0,0:13:32.95,0:13:38.19,Main,Men,0000,0000,0000,,I don't know, but you'd probably get \Nmore money for their hearts, right?
+Dialogue: 0,0:13:39.34,0:13:41.15,Main,Orcs,0000,0000,0000,,You bastards...
+Dialogue: 0,0:13:41.15,0:13:42.40,Main,Men,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:13:52.96,0:13:54.54,Main,Valtel,0000,0000,0000,,Die! Die!
+Dialogue: 0,0:13:54.54,0:13:57.47,Main,Valtel,0000,0000,0000,,I'll kill every last demon in the world!
+Dialogue: 0,0:14:01.50,0:14:03.74,Main,Valtel,0000,0000,0000,,Burn! Burn!
+Dialogue: 0,0:14:29.01,0:14:30.40,Main,E Rudle,0000,0000,0000,,Is she dead?
+Dialogue: 0,0:14:30.40,0:14:32.16,Main,Man,0000,0000,0000,,She's still alive.
+Dialogue: 0,0:14:32.16,0:14:35.00,Main,Man,0000,0000,0000,,Demons are tough.
+Dialogue: 0,0:14:35.00,0:14:37.48,Main,Man,0000,0000,0000,,You can kill her immediately, if you want.
+Dialogue: 0,0:14:40.72,0:14:42.81,Main,Cefiro,0000,0000,0000,,You must not think much of me.
+Dialogue: 0,0:14:43.44,0:14:48.99,Main,Cefiro,0000,0000,0000,,A weakling like you could never kill me.
+Dialogue: 0,0:14:50.74,0:14:54.45,Main,E Rudle,0000,0000,0000,,This is Cefiro, the commander \Nof the Demon Lord's 7th Corps.
+Dialogue: 0,0:14:55.50,0:14:58.91,Main,Cefiro,0000,0000,0000,,High Commander of the \NRed Dragon Division, E Rudle.
+Dialogue: 0,0:14:59.18,0:15:01.15,Main,E Rudle,0000,0000,0000,,We've met before.
+Dialogue: 0,0:15:01.91,0:15:05.34,Main,Cefiro,0000,0000,0000,,Oh, have we?
+Dialogue: 0,0:15:16.25,0:15:19.32,Flashback,Soldier,0000,0000,0000,,Retreat! Retreat!
+Dialogue: 0,0:15:20.49,0:15:22.45,Flashback,Cefiro,0000,0000,0000,,You get to survive.
+Dialogue: 0,0:15:24.40,0:15:26.70,Flashback,E Rudle,0000,0000,0000,,Some other time, then.
+Dialogue: 0,0:15:28.45,0:15:34.48,Main,Cefiro,0000,0000,0000,,I'm sure if I killed you then, I wouldn't \Nfind myself humiliated like this.
+Dialogue: 0,0:15:35.17,0:15:38.41,Main,E Rudle,0000,0000,0000,,I've heard that one of \Nyour men is very talented.
+Dialogue: 0,0:15:40.08,0:15:43.83,Main,E Rudle,0000,0000,0000,,I'm sure he won't leave you like this.
+Dialogue: 0,0:15:43.83,0:15:47.00,Main,Cefiro,0000,0000,0000,,Was that your plan from the start?!
+Dialogue: 0,0:15:47.00,0:15:52.97,Main,E Rudle,0000,0000,0000,,I've been ordered to annihilate \Nyou and the rest of the 7th Corps.
+Dialogue: 0,0:15:54.89,0:15:55.93,Main,Cefiro,0000,0000,0000,,Kill me!
+Dialogue: 0,0:15:55.93,0:15:58.84,Main,Cefiro,0000,0000,0000,,I can't take this humiliation!
+Dialogue: 0,0:15:58.84,0:16:00.90,Main,Cefiro,0000,0000,0000,,Just kill me now!
+Dialogue: 0,0:16:02.16,0:16:03.58,Main,Cefiro,0000,0000,0000,,Wait, E Rudle!
+Dialogue: 0,0:16:05.79,0:16:10.83,Main,E Rudle,0000,0000,0000,,I'll guarantee your safety until \Nthe day of the mission.
+Dialogue: 0,0:16:19.20,0:16:20.18,Main,Cefiro,0000,0000,0000,,Ike...
+Dialogue: 0,0:16:22.00,0:16:23.16,Main,Cefiro,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:17:41.19,0:17:43.45,Main,Gunther,0000,0000,0000,,Ike-dono, I'm coming in.
+Dialogue: 0,0:17:43.72,0:17:44.84,Main,Ike,0000,0000,0000,,Gunther-sama.
+Dialogue: 0,0:17:47.69,0:17:50.67,Main,Gunther,0000,0000,0000,,The demons and humans are quickly \Nlearning to fight cohesively,
+Dialogue: 0,0:17:50.67,0:17:52.34,Main,Gunther,0000,0000,0000,,despite the short amount\N of time they've trained.
+Dialogue: 0,0:17:52.34,0:17:54.34,Main,Gunther,0000,0000,0000,,And our prototype weapons are all set.
+Dialogue: 0,0:17:54.68,0:17:56.62,Main,Ike,0000,0000,0000,,I appreciate it.
+Dialogue: 0,0:17:56.62,0:17:57.55,Main,Gunther,0000,0000,0000,,No, no.
+Dialogue: 0,0:17:58.24,0:18:00.68,Main,Gunther,0000,0000,0000,,I'm just on edge, is all.
+Dialogue: 0,0:18:01.24,0:18:05.27,Main,Gunther,0000,0000,0000,,It's a head-on fight with the \Nhumans this time, after all.
+Dialogue: 0,0:18:05.61,0:18:11.29,Main,Gunther,0000,0000,0000,,So, not to hurry you, but when \Nis the attack order coming?
+Dialogue: 0,0:18:11.29,0:18:14.73,Main,Ike,0000,0000,0000,,The situation is still dire.
+Dialogue: 0,0:18:14.73,0:18:18.05,Main,Ike,0000,0000,0000,,I sent Jiron to do recon \Nearly this morning.
+Dialogue: 0,0:18:18.05,0:18:21.20,Main,Ike,0000,0000,0000,,When his report comes in, \Nwe'll hold a conference.
+Dialogue: 0,0:18:24.39,0:18:25.83,Main,Jiron,0000,0000,0000,,Walk softly.
+Dialogue: 0,0:18:25.83,0:18:27.63,Main,Jiron,0000,0000,0000,,If the enemy sees us, we're done for.
+Dialogue: 0,0:18:27.63,0:18:28.31,Main,Orc,0000,0000,0000,,Ugah!
+Dialogue: 0,0:18:28.31,0:18:29.55,Main,Jiron,0000,0000,0000,,Don't say "Ugah!"
+Dialogue: 0,0:18:29.55,0:18:31.81,Main,Jiron,0000,0000,0000,,I said, walk quietly!
+Dialogue: 0,0:18:31.81,0:18:32.67,Main,Orc,0000,0000,0000,,Ugah!
+Dialogue: 0,0:18:33.87,0:18:35.94,Main,Jiron,0000,0000,0000,,Sheesh...
+Dialogue: 0,0:18:37.15,0:18:39.28,Main,Jiron,0000,0000,0000,,What does "Ugah" even mean? Oink. Oink.
+Dialogue: 0,0:18:39.28,0:18:40.67,Main,Jiron,0000,0000,0000,,Ugah. Ugah. Oink. Oink.
+Dialogue: 0,0:18:41.37,0:18:44.70,Main,Jiron,0000,0000,0000,,Now, how are the castle walls holding up?
+Dialogue: 0,0:18:46.06,0:18:47.52,Main,Jiron,0000,0000,0000,,Th-That's...
+Dialogue: 0,0:18:53.90,0:18:58.28,Main,Lilith,0000,0000,0000,,Where'd that ugly pig run off to?
+Dialogue: 0,0:18:58.28,0:19:02.08,Main,Lilith,0000,0000,0000,,My nails and skin are a mess after \Nsleeping outside so many nights.
+Dialogue: 0,0:19:02.08,0:19:07.58,Main,Lilith,0000,0000,0000,,I can't wait to end this war and suck all \Nthe life energy from those loser men.
+Dialogue: 0,0:19:08.73,0:19:10.87,Main,Lilith,0000,0000,0000,,Wh-What's wrong, ugly pig?
+Dialogue: 0,0:19:10.87,0:19:14.03,Main,Lilith,0000,0000,0000,,If you're back, you should say so.
+Dialogue: 0,0:19:14.03,0:19:16.04,Main,Lilith,0000,0000,0000,,Ike-sama, the pig—
+Dialogue: 0,0:19:16.04,0:19:17.59,Main,Lilith,0000,0000,0000,,I mean...
+Dialogue: 0,0:19:17.59,0:19:19.83,Main,Lilith,0000,0000,0000,,Jiron is back.
+Dialogue: 0,0:19:20.58,0:19:22.01,Main,Ike,0000,0000,0000,,You're back, Jiron?
+Dialogue: 0,0:19:22.01,0:19:24.01,Main,Ike,0000,0000,0000,,So, what's the situation in Alesta?
+Dialogue: 0,0:19:24.49,0:19:27.47,Main,Jiron,0000,0000,0000,,Well, um...
+Dialogue: 0,0:19:50.76,0:19:53.90,Main,Jiron,0000,0000,0000,,Wh-What do we do, Ike-sama?
+Dialogue: 0,0:19:54.42,0:19:56.99,Main,Lilith,0000,0000,0000,,Hey, what do you see?
+Dialogue: 0,0:19:56.99,0:19:59.26,Main,Lilith,0000,0000,0000,,Tell me, ugly pig!
+Dialogue: 0,0:19:59.26,0:20:00.30,Main,Jiron,0000,0000,0000,,Oink, oink!
+Dialogue: 0,0:20:00.59,0:20:03.36,Main,Lilith,0000,0000,0000,,Quit oinking and spit it out!
+Dialogue: 0,0:20:03.36,0:20:06.05,Main,Gunther,0000,0000,0000,,It may be best if you don't look, missy.
+Dialogue: 0,0:20:06.93,0:20:09.47,Main,Gunther,0000,0000,0000,,So, what do we do, Ike-dono?
+Dialogue: 0,0:20:11.92,0:20:15.19,Main,Ike,0000,0000,0000,,Gunther-sama, there's something I've learned.
+Dialogue: 0,0:20:15.96,0:20:18.15,Main,Ike,0000,0000,0000,,Cefiro-sama is alive.
+Dialogue: 0,0:20:20.07,0:20:24.46,Main,Ike,0000,0000,0000,,We rushed here, believing \Nthe Demon Lord's words.
+Dialogue: 0,0:20:24.46,0:20:27.28,Main,Ike,0000,0000,0000,,But there was something I was afraid of.
+Dialogue: 0,0:20:27.28,0:20:33.25,Main,Ike,0000,0000,0000,,I feared that Cefiro-sama \Nmight have already been slain.
+Dialogue: 0,0:20:33.92,0:20:38.86,Main,Gunther,0000,0000,0000,,I see. But isn't it also possible \Nthat that scarecrow was
+Dialogue: 0,0:20:38.86,0:20:43.72,Main,Gunther,0000,0000,0000,,put up there to make you think \Nshe's alive when she isn't?
+Dialogue: 0,0:20:43.72,0:20:48.72,Main,Ike,0000,0000,0000,,It's not easy to get the supplies \Nneeded to feed five thousand troops.
+Dialogue: 0,0:20:48.72,0:20:51.58,Main,Ike,0000,0000,0000,,They'll want to end this soon.
+Dialogue: 0,0:20:51.58,0:20:54.61,Main,Lilith,0000,0000,0000,,Do you know what they're saying?
+Dialogue: 0,0:20:52.03,0:20:56.98,Main - Top,Ike,0000,0000,0000,,They have to deal with \NBeio, Gamos, and Kushana, too.
+Dialogue: 0,0:20:54.61,0:20:56.25,Main,Jiron,0000,0000,0000,,Nope.
+Dialogue: 0,0:20:56.98,0:20:57.60,Main,Ike,0000,0000,0000,,Jiron.
+Dialogue: 0,0:20:57.60,0:20:59.15,Main,Jiron,0000,0000,0000,,Y-Yes?
+Dialogue: 0,0:20:59.15,0:21:01.10,Main,Ike,0000,0000,0000,,What's the name of the enemy general?
+Dialogue: 0,0:21:01.10,0:21:06.11,Main,Jiron,0000,0000,0000,,Um, it's E Rudle, \NCommander of the Red Dragon Division.
+Dialogue: 0,0:21:07.35,0:21:11.03,Main,Ike,0000,0000,0000,,E Rudle. I've heard he's incredibly talented.
+Dialogue: 0,0:21:11.03,0:21:16.12,Main,Ike,0000,0000,0000,,If he wants to annihilate \Nme and the other brigades,
+Dialogue: 0,0:21:16.12,0:21:20.12,Main,Ike,0000,0000,0000,,it wouldn't make sense to kill Cefiro-sama \Nwhen she could be used as bait.
+Dialogue: 0,0:21:21.09,0:21:24.77,Main,Ike,0000,0000,0000,,But we don't know her current state..
+Dialogue: 0,0:21:24.77,0:21:27.54,Main,Ike,0000,0000,0000,,She may be too wounded to move.
+Dialogue: 0,0:21:27.54,0:21:32.56,Main,Gunther,0000,0000,0000,,Which means, even if we know it's \Na trap, we still have to attack?
+Dialogue: 0,0:21:32.56,0:21:36.61,Main,Ike,0000,0000,0000,,Yes. We need to move fast.
+Dialogue: 0,0:21:36.61,0:21:39.52,Main,Ike,0000,0000,0000,,I'll describe our strategy at the conference.
+Dialogue: 0,0:21:39.95,0:21:41.51,Main,Ike,0000,0000,0000,,And Gunther-sama...
+Dialogue: 0,0:21:43.00,0:21:45.45,Main,Ike,0000,0000,0000,,I'd like your help.
+Dialogue: 0,0:21:46.58,0:21:47.66,Main,Gunther,0000,0000,0000,,Of course.
+Dialogue: 0,0:21:48.43,0:21:49.82,Main,Ike,0000,0000,0000,,Lilith! Jiron!
+Dialogue: 0,0:21:50.37,0:21:52.83,Main,Ike,0000,0000,0000,,I want your help, too.
+Dialogue: 0,0:21:54.16,0:21:55.54,Main,Both,0000,0000,0000,,You can count on us!
+Dialogue: 0,0:21:56.22,0:22:01.07,Main,Ike,0000,0000,0000,,Okay! We'll launch our attack at dawn!
+Dialogue: 0,0:22:01.07,0:22:02.58,Main,All,0000,0000,0000,,Yeah!
+Dialogue: 0,0:23:34.35,0:23:38.93,Ep_Title,All,0000,0000,0000,,{\fad(1100,825)\c&HECF1F2&\bord.5\shad0}General E Rudle
+
+ 
